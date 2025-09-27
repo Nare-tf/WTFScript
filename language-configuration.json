@@ -1,0 +1,38 @@
+{
+  "comments": {
+    "lineComment": {
+        "comment": "#"
+    }
+  },
+  "brackets": [
+    ["{", "}"],
+    ["[", "]"],
+    ["(", ")"]
+  ],
+  "autoClosingPairs": [
+    { "open": "{", "close": "}" },
+    { "open": "[", "close": "]" },
+    { "open": "(", "close": ")" },
+    { "open": "\"", "close": "\"", "notIn": ["string"] },
+    { "open": "'", "close": "'", "notIn": ["string", "comment"] }
+  ],
+  "surroundingPairs": [
+    { "open": "{", "close": "}" },
+    { "open": "[", "close": "]" },
+    { "open": "(", "close": ")" },
+    { "open": "\"", "close": "\"" },
+    { "open": "'", "close": "'" }
+  ],
+  "wordPattern": "[a-zA-Z_][a-zA-Z0-9_]*",
+  "indentationRules": {
+    "increaseIndentPattern": "^(\\s)*(if_the_hell|keep_doing_this_shit)\\b.*$",
+    "decreaseIndentPattern": "^(\\s)*(otherwise_fuck_it|done_with_this_shit)\\b.*$"
+  },
+  "folding": {
+    "offSide": true,
+    "markers": {
+      "start": "^\\s*(#region)\\b",
+      "end": "^\\s*(#endregion)\\b"
+    }
+  }
+}

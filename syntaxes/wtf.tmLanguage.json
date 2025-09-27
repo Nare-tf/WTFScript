@@ -1,0 +1,96 @@
+{
+  "scopeName": "source.wtf",
+  "fileTypes": ["wtf"],
+  "name": "WTFScript",
+  "patterns": [
+    {
+      "include": "#comments"
+    },
+    {
+      "include": "#strings"
+    },
+    {
+      "include": "#numbers"
+    },
+    {
+      "include": "#keywords"
+    },
+    {
+      "include": "#variables"
+    }
+  ],
+  "repository": {
+    "comments": {
+      "patterns": [
+        {
+          "name": "comment.line.number-sign.wtf",
+          "match": "#.*$"
+        }
+      ]
+    },
+    "strings": {
+      "patterns": [
+        {
+          "name": "string.quoted.double.wtf",
+          "begin": "\"",
+          "end": "\"",
+          "patterns": [
+            {
+              "name": "constant.character.escape.wtf",
+              "match": "\\\\."
+            }
+          ]
+        }
+      ]
+    },
+    "numbers": {
+      "patterns": [
+        {
+          "name": "constant.numeric.wtf",
+          "match": "\\b\\d+\\b"
+        }
+      ]
+    },
+    "keywords": {
+      "patterns": [
+        {
+          "name": "keyword.control.flow.wtf",
+          "match": "\\b(if_the_hell|otherwise_fuck_it|keep_doing_this_shit|done_with_this_shit)\\b"
+        },
+        {
+          "name": "keyword.control.declare.wtf",
+          "match": "\\b(yo_this_exists|give_this_shit)\\b"
+        },
+        {
+          "name": "keyword.control.io.wtf",
+          "match": "\\b(say_that_shit|listen_up_bitch)\\b"
+        },
+        {
+          "name": "keyword.control.arithmetic.wtf",
+          "match": "\\b(sum_this_crap|minus_the_damn_thing)\\b"
+        },
+        {
+          "name": "keyword.control.function.wtf",
+          "match": "\\b(heres_the_damn_plan|take_this_and_go)\\b"
+        },
+        {
+          "name": "keyword.debug.wtf",
+          "match": "\\b(wtf_is_this)\\b"
+        }
+      ]
+    },
+    "variables": {
+      "patterns": [
+        {
+          "name": "variable.other.wtf",
+          "match": "\\b[a-zA-Z_][a-zA-Z0-9_]*\\b",
+          "captures": {
+            "0": {
+              "name": "variable.other.wtf"
+            }
+          }
+        }
+      ]
+    }
+  }
+}
